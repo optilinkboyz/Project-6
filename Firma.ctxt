@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=Firma
+comment1.params=
+comment1.target=java.util.HashMap\ getLieferanten()
+comment2.params=lieferanten
+comment2.target=void\ setLieferanten(java.util.HashMap)
+numComments=3

@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=TestReachable
+comment1.params=values
+comment1.target=java.util.ArrayList\ createCoins(int[])
+comment2.params=
+comment2.target=void\ testExample1_sum20()
+comment3.params=
+comment3.target=void\ testExample2_sum3()
+comment4.params=
+comment4.target=void\ testNullList()
+comment5.params=
+comment5.target=void\ testEmptyList()
+comment6.params=
+comment6.target=void\ testZeroSum()
+comment7.params=
+comment7.target=void\ testNegativeSum()
+numComments=8

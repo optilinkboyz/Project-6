@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.target=Payroll
+comment1.params=salaries
+comment1.target=java.util.Map\ getSalaryExpenses(java.util.Map)
+numComments=2

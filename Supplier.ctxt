@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Supplier
+comment1.params=name
+comment1.target=Supplier(java.lang.String)
+comment2.params=
+comment2.target=java.util.List\ getAvailableProducts()
+comment3.params=product
+comment3.target=void\ addProduct(Product)
+comment4.params=
+comment4.target=java.lang.String\ getProductName()
+numComments=5

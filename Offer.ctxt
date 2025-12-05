@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Offer
+comment1.params=price
+comment1.target=Offer(double)
+comment2.params=
+comment2.target=double\ getPrice()
+comment3.params=
+comment3.target=int\ getDeliveryTime()
+comment4.params=obj
+comment4.target=boolean\ equals(java.lang.Object)
+comment5.params=
+comment5.target=int\ hashCode()
+numComments=6

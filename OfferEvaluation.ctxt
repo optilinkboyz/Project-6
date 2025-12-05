@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=OfferEvaluation
+comment1.params=offers
+comment1.target=java.util.HashSet\ getCandidates(java.util.HashSet)
+comment2.params=a\ b
+comment2.target=boolean\ dominates(Offer,\ Offer)
+numComments=3

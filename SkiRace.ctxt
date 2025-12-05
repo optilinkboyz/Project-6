@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=SkiRace
+comment1.params=
+comment1.target=SkiRace()
+comment2.params=
+comment2.target=java.util.List\ getResult()
+comment3.params=results
+comment3.target=void\ setResults(java.util.List)
+numComments=4

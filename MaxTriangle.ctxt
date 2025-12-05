@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=MaxTriangle
+comment1.params=points
+comment1.target=java.util.Collection\ getMaxTriangle(java.util.Collection)
+comment2.params=p1\ p2\ p3
+comment2.target=double\ calculateArea(Point,\ Point,\ Point)
+numComments=3

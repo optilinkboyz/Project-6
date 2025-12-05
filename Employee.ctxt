@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Employee
+comment1.params=name\ department
+comment1.target=Employee(java.lang.String,\ Department)
+comment2.params=
+comment2.target=Department\ getDepartment()
+comment3.params=
+comment3.target=java.lang.String\ getName()
+comment4.params=obj
+comment4.target=boolean\ equals(java.lang.Object)
+comment5.params=
+comment5.target=int\ hashCode()
+numComments=6

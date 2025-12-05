@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=Sum
+comment1.params=sum
+comment1.target=Sum(int)
+comment2.params=coins\ sum
+comment2.target=boolean\ reachable(java.util.ArrayList,\ int)
+numComments=3

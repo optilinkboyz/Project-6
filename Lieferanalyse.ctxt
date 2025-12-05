@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Lieferanalyse
+comment0.text=\r\n\ This\ class\ returns\ the\ percentage\ of\ Lieferant\ \r\n\ of\ the\ total\ volume\ delivered\ to\ company\r\n
+comment1.params=firma\ lieferant
+comment1.target=double\ getUmsatzanteil(Firma,\ Lieferant)
+numComments=2

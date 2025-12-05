@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=TesteLieferanalyse
+comment1.params=
+comment1.target=void\ setUp()
+comment2.params=
+comment2.target=void\ testEinzelnerLieferant()
+comment2.text=\r\n\ Test\:\ multiple\ suppliers\ with\ equal\ shares\r\n
+comment3.params=
+comment3.target=void\ testMehrereLieferantenGleicheAnteile()
+comment4.params=
+comment4.target=void\ testLeereLieferantenliste()
+comment4.text=\r\n\ Test\ empty\ supplier\ list\r\n
+comment5.params=
+comment5.target=void\ testNullLieferantenliste()
+comment5.text=\r\n\ Test\ null\ supplier\r\n
+numComments=6
